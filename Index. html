@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Little New Year Surprise ✨</title>
+<style>
+*{box-sizing:border-box} body{margin:0;min-height:100vh;font-family:Georgia,serif;color:#fff;background:radial-gradient(circle at 50% 10%,#26345c 0,#10162e 42%,#080b19 100%);overflow-x:hidden}
+.stars,.stars:before,.stars:after{position:fixed;inset:0;content:"";pointer-events:none;background-image:radial-gradient(2px 2px at 20% 30%,#fff 50%,transparent 55%),radial-gradient(1px 1px at 70% 20%,#fff 50%,transparent 55%),radial-gradient(1.5px 1.5px at 85% 70%,#ffe6a6 50%,transparent 55%),radial-gradient(1px 1px at 40% 80%,#fff 50%,transparent 55%);background-size:280px 240px;opacity:.65;animation:twinkle 4s infinite alternate}
+.stars:before{transform:translate(80px,50px);opacity:.4}.stars:after{transform:translate(-50px,90px);opacity:.3}
+@keyframes twinkle{to{opacity:.25}}
+main{position:relative;z-index:2;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:28px 16px}
+.card{width:min(520px,100%);text-align:center;padding:34px 24px 30px;border:1px solid rgba(255,224,165,.35);border-radius:26px;background:rgba(14,20,43,.78);box-shadow:0 20px 70px #0008, inset 0 0 35px #d5a64b0d;backdrop-filter:blur(10px)}
+.kicker{letter-spacing:4px;text-transform:uppercase;font:11px Arial,sans-serif;color:#f4d89c}
+h1{font-size:clamp(38px,9vw,60px);line-height:1.05;margin:14px 0;color:#ffe5a8;text-shadow:0 0 24px #f6c86b55}
+.subtitle{font:14px Arial,sans-serif;color:#d4d9e9;line-height:1.7}
+.envelope-wrap{height:180px;display:flex;align-items:center;justify-content:center;margin:20px 0}
+.envelope{position:relative;width:210px;height:130px;border:0;background:transparent;cursor:pointer;filter:drop-shadow(0 12px 18px #0008);transition:transform .3s}
+.envelope:hover{transform:translateY(-5px) scale(1.03)}
+.env-body{position:absolute;inset:25px 0 0;background:linear-gradient(145deg,#d8b36c,#a87936);border-radius:8px;clip-path:polygon(0 0,100% 0,100% 100%,0 100%)}
+.env-flap{position:absolute;top:25px;left:0;width:100%;height:80px;background:linear-gradient(135deg,#f4d99b,#bd914e);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .8s;z-index:3}
+.seal{position:absolute;z-index:4;left:calc(50% - 17px);top:77px;width:34px;height:34px;border-radius:50%;background:#7d263c;color:#ffe8b4;display:grid;place-items:center;font-size:17px;box-shadow:0 2px 8px #0005}
+.envelope.open .env-flap{transform:rotateX(180deg);z-index:0}
+.envelope.open{transform:translateY(8px)}
+button,.music{border:1px solid #e7c987;background:linear-gradient(135deg,#f2d99e,#c49a55);color:#20213a;padding:13px 22px;border-radius:30px;font-weight:bold;cursor:pointer;font-size:14px;box-shadow:0 8px 22px #0004}
+button:hover,.music:hover{filter:brightness(1.08)}
+.message{display:none;animation:rise .9s ease both}
+.message.show{display:block}
+@keyframes rise{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+.to{color:#f5d99e;font-size:20px;margin:10px 0}
+.note{font:15px/1.8 Arial,sans-serif;color:#e4e8f4;margin:16px auto;max-width:410px}
+.wishes{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:22px 0}
+.wish{padding:13px 8px;border:1px solid #d9bd7b44;border-radius:14px;background:#ffffff09;font:12px Arial,sans-serif;color:#f4e7c8}
+.wish b{display:block;font:18px Georgia,serif;color:#ffe3a1;margin-bottom:5px}
+.footer{font:11px Arial,sans-serif;color:#9da8c5;margin-top:22px}
+.music{position:fixed;z-index:5;right:14px;top:14px;padding:10px 14px;font-size:12px}
+.firework{position:fixed;z-index:1;width:5px;height:5px;border-radius:50%;background:#ffe6a3;box-shadow:0 0 10px 4px #ffcf6b;animation:burst 2.5s ease-out infinite}
+.f1{top:22%;left:16%;animation-delay:.3s}.f2{top:30%;right:15%;animation-delay:1.2s}.f3{top:72%;left:12%;animation-delay:1.8s}
+@keyframes burst{0%{opacity:0;transform:scale(.2)}15%{opacity:1}70%{opacity:.7;transform:scale(1.8);box-shadow:0 -28px #ffe5a3,20px -18px #f6bd70,28px 0 #fff0bd,18px 20px #e6a6bd,0 28px #ffe5a3,-20px 18px #f6bd70,-28px 0 #fff0bd,-18px -20px #e6a6bd}100%{opacity:0;transform:scale(.2)}}
+@media(max-width:390px){.card{padding:28px 17px}.wishes{gap:7px}.wish{padding:11px 5px}}
+</style>
+</head>
+<body>
+<div class="stars"></div><div class="firework f1"></div><div class="firework f2"></div><div class="firework f3"></div>
+<button class="music" id="musicBtn" type="button">♫ Play soft music</button>
+<main><section class="card">
+<div class="kicker">A little surprise for you</div>
+<h1>Happy New<br>Year <span>2027</span> ✨</h1>
+<p class="subtitle">A new chapter, a fresh beginning, and a thousand beautiful possibilities.</p>
+<div class="envelope-wrap">
+<button class="envelope" id="envelope" aria-label="Open your New Year surprise">
+<span class="env-body"></span><span class="env-flap"></span><span class="seal">✦</span>
+</button>
+</div>
+<button id="openBtn" type="button">Open your surprise 💌</button>
+<div class="message" id="message">
+<div class="to">To someone special 🤍</div>
+<p class="note">May this year bring you peaceful days, genuine smiles, beautiful opportunities and countless reasons to be grateful. May every new beginning lead you towards something wonderful.</p>
+<div class="wishes">
+<div class="wish"><b>🌷 Kindness</b>A heart that makes the world softer.</div>
+<div class="wish"><b>✨ Strength</b>Courage for every new challenge.</div>
+<div class="wish"><b>🕊️ Peace</b>Calm days and a lighter heart.</div>
+<div class="wish"><b>🌟 Success</b>Dreams turning into achievements.</div>
+</div>
+<p class="note">Wishing you 12 months of happiness, 52 weeks of blessings and 365 days of hope. Happy New Year! 🥂</p>
+<button id="againBtn" type="button">Read it again ✨</button>
+</div>
+<div class="footer">Made with warm wishes • New Year 2027</div>
+</section></main>
+<script>
+const envelope=document.getElementById('envelope'), msg=document.getElementById('message'), openBtn=document.getElementById('openBtn');
+function reveal(){envelope.classList.add('open');msg.classList.add('show');openBtn.style.display='none';}
+envelope.addEventListener('click',reveal);openBtn.addEventListener('click',reveal);
+document.getElementById('againBtn').addEventListener('click',()=>{msg.classList.remove('show');envelope.classList.remove('open');openBtn.style.display='inline-block';});
+let audioCtx=null,oscillators=[],playing=false;
+document.getElementById('musicBtn').addEventListener('click',async()=>{
+ const btn=document.getElementById('musicBtn');
+ if(!playing){
+  audioCtx=new (window.AudioContext||window.webkitAudioContext)(); await audioCtx.resume();
+  const notes=[261.63,329.63,392,329.63,293.66,349.23,440,349.23]; let i=0;
+  const playNote=()=>{if(!playing)return;const o=audioCtx.createOscillator(),g=audioCtx.createGain();o.type='sine';o.frequency.value=notes[i++%notes.length];g.gain.setValueAtTime(.0001,audioCtx.currentTime);g.gain.exponentialRampToValueAtTime(.035,audioCtx.currentTime+.08);g.gain.exponentialRampToValueAtTime(.0001,audioCtx.currentTime+.55);o.connect(g);g.connect(audioCtx.destination);o.start();o.stop(audioCtx.currentTime+.6);setTimeout(playNote,620);};
+  playing=true;playNote();btn.textContent='Ⅱ Pause music';
+ }else{playing=false;if(audioCtx){audioCtx.close();audioCtx=null;}btn.textContent='♫ Play soft music';}
+});
+</script>
+</body></html>
