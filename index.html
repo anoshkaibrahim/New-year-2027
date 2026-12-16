@@ -1,86 +1,66 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>A Little New Year Surprise ✨</title>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>New Year Surprise 2027 💗</title>
 <style>
-*{box-sizing:border-box} body{margin:0;min-height:100vh;font-family:Georgia,serif;color:#fff;background:radial-gradient(circle at 50% 10%,#26345c 0,#10162e 42%,#080b19 100%);overflow-x:hidden}
-.stars,.stars:before,.stars:after{position:fixed;inset:0;content:"";pointer-events:none;background-image:radial-gradient(2px 2px at 20% 30%,#fff 50%,transparent 55%),radial-gradient(1px 1px at 70% 20%,#fff 50%,transparent 55%),radial-gradient(1.5px 1.5px at 85% 70%,#ffe6a6 50%,transparent 55%),radial-gradient(1px 1px at 40% 80%,#fff 50%,transparent 55%);background-size:280px 240px;opacity:.65;animation:twinkle 4s infinite alternate}
-.stars:before{transform:translate(80px,50px);opacity:.4}.stars:after{transform:translate(-50px,90px);opacity:.3}
-@keyframes twinkle{to{opacity:.25}}
-main{position:relative;z-index:2;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:28px 16px}
-.card{width:min(520px,100%);text-align:center;padding:34px 24px 30px;border:1px solid rgba(255,224,165,.35);border-radius:26px;background:rgba(14,20,43,.78);box-shadow:0 20px 70px #0008, inset 0 0 35px #d5a64b0d;backdrop-filter:blur(10px)}
-.kicker{letter-spacing:4px;text-transform:uppercase;font:11px Arial,sans-serif;color:#f4d89c}
-h1{font-size:clamp(38px,9vw,60px);line-height:1.05;margin:14px 0;color:#ffe5a8;text-shadow:0 0 24px #f6c86b55}
-.subtitle{font:14px Arial,sans-serif;color:#d4d9e9;line-height:1.7}
-.envelope-wrap{height:180px;display:flex;align-items:center;justify-content:center;margin:20px 0}
-.envelope{position:relative;width:210px;height:130px;border:0;background:transparent;cursor:pointer;filter:drop-shadow(0 12px 18px #0008);transition:transform .3s}
-.envelope:hover{transform:translateY(-5px) scale(1.03)}
-.env-body{position:absolute;inset:25px 0 0;background:linear-gradient(145deg,#d8b36c,#a87936);border-radius:8px;clip-path:polygon(0 0,100% 0,100% 100%,0 100%)}
-.env-flap{position:absolute;top:25px;left:0;width:100%;height:80px;background:linear-gradient(135deg,#f4d99b,#bd914e);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .8s;z-index:3}
-.seal{position:absolute;z-index:4;left:calc(50% - 17px);top:77px;width:34px;height:34px;border-radius:50%;background:#7d263c;color:#ffe8b4;display:grid;place-items:center;font-size:17px;box-shadow:0 2px 8px #0005}
-.envelope.open .env-flap{transform:rotateX(180deg);z-index:0}
-.envelope.open{transform:translateY(8px)}
-button,.music{border:1px solid #e7c987;background:linear-gradient(135deg,#f2d99e,#c49a55);color:#20213a;padding:13px 22px;border-radius:30px;font-weight:bold;cursor:pointer;font-size:14px;box-shadow:0 8px 22px #0004}
-button:hover,.music:hover{filter:brightness(1.08)}
-.message{display:none;animation:rise .9s ease both}
-.message.show{display:block}
-@keyframes rise{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
-.to{color:#f5d99e;font-size:20px;margin:10px 0}
-.note{font:15px/1.8 Arial,sans-serif;color:#e4e8f4;margin:16px auto;max-width:410px}
-.wishes{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:22px 0}
-.wish{padding:13px 8px;border:1px solid #d9bd7b44;border-radius:14px;background:#ffffff09;font:12px Arial,sans-serif;color:#f4e7c8}
-.wish b{display:block;font:18px Georgia,serif;color:#ffe3a1;margin-bottom:5px}
-.footer{font:11px Arial,sans-serif;color:#9da8c5;margin-top:22px}
-.music{position:fixed;z-index:5;right:14px;top:14px;padding:10px 14px;font-size:12px}
-.firework{position:fixed;z-index:1;width:5px;height:5px;border-radius:50%;background:#ffe6a3;box-shadow:0 0 10px 4px #ffcf6b;animation:burst 2.5s ease-out infinite}
-.f1{top:22%;left:16%;animation-delay:.3s}.f2{top:30%;right:15%;animation-delay:1.2s}.f3{top:72%;left:12%;animation-delay:1.8s}
-@keyframes burst{0%{opacity:0;transform:scale(.2)}15%{opacity:1}70%{opacity:.7;transform:scale(1.8);box-shadow:0 -28px #ffe5a3,20px -18px #f6bd70,28px 0 #fff0bd,18px 20px #e6a6bd,0 28px #ffe5a3,-20px 18px #f6bd70,-28px 0 #fff0bd,-18px -20px #e6a6bd}100%{opacity:0;transform:scale(.2)}}
-@media(max-width:390px){.card{padding:28px 17px}.wishes{gap:7px}.wish{padding:11px 5px}}
-</style>
-</head>
+*{box-sizing:border-box}body{margin:0;background:#ffeaf1;color:#9b123c;font-family:Arial,sans-serif;min-height:100vh;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;background:linear-gradient(135deg,#fff8fb,#ffe4ed 55%,#ffd8e5);z-index:-2}
+#floaters{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:-1}.float{position:absolute;bottom:-35px;color:#e95c8b;opacity:.55;animation:floatUp linear infinite}
+@keyframes floatUp{to{transform:translateY(-115vh) rotate(35deg);opacity:0}}
+.music{position:fixed;right:16px;top:16px;border:2px solid #b51d4c;background:#fff8fb;color:#a51643;border-radius:30px;padding:11px 19px;font-weight:bold;box-shadow:0 5px 15px #a5164320;z-index:5}
+main{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:78px 16px 28px}
+.screen{display:none;width:min(520px,100%);min-height:650px;text-align:center;padding:35px 22px 28px;border:2px solid #f3bfd0;border-radius:26px;background:#fff9fcdd;box-shadow:0 12px 35px #a51b4a18}
+.screen.active{display:flex;flex-direction:column;align-items:center;justify-content:center;animation:appear .65s ease}
+@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.heart{font-size:48px;margin-bottom:10px;filter:drop-shadow(0 4px 4px #d34b7740)}
+.small{letter-spacing:4px;font-size:12px;margin:8px 0 12px}
+h1{font-family:Georgia,serif;font-style:italic;font-size:clamp(38px,9vw,56px);line-height:1.08;margin:5px 0 18px;color:#a70f40}
+h2{font-family:Georgia,serif;font-style:italic;font-size:clamp(32px,8vw,45px);margin:8px 0 12px}
+p{line-height:1.7;color:#87324e}
+.dots{display:flex;gap:17px;margin:22px}.dot{width:17px;height:17px;border:2px solid #a51643;border-radius:50%}.dot.on{background:#bd174b}
+.keypad{display:grid;grid-template-columns:repeat(3,82px);gap:13px;justify-content:center;margin:12px auto 18px}
+.key{height:75px;border-radius:50%;border:1px solid #efbfd0;background:#fff;color:#9e1643;font: bold 25px Georgia;box-shadow:0 5px 12px #a51b4a18}
+.key:active,.btn:active{transform:scale(.96)}
+.btn{border:0;border-radius:35px;background:linear-gradient(100deg,#c4144b,#e33d70);color:white;font-weight:bold;font-size:16px;padding:15px 28px;box-shadow:0 8px 20px #b51d4c35;margin:12px auto;min-width:175px}
+.hint{font-size:12px;color:#a35a72}
+.balloon-area{display:flex;flex-wrap:wrap;justify-content:center;gap:18px;margin:28px 0;max-width:370px}
+.balloon{border:0;background:transparent;font-size:55px;filter:drop-shadow(0 5px 4px #c44b6a35);animation:bob 2s ease-in-out infinite alternate}
+.balloon:nth-child(even){animation-delay:.7s}@keyframes bob{to{transform:translateY(-13px)}}
+.balloon.gone{visibility:hidden}
+.quality{background:#fff;border:2px solid #f0c3d2;border-radius:17px;padding:14px 12px;margin:7px;box-shadow:0 5px 15px #a51b4a12;flex:1 1 38%;font-size:14px}
+.quality b{display:block;font:italic 23px Georgia;color:#b3164a;margin-bottom:5px}
+.grid{display:flex;flex-wrap:wrap;width:100%;margin:12px 0}
+.cake{font-size:105px;cursor:pointer;animation:bob 1.6s infinite alternate}
+.poem{background:#fff;border:2px solid #f2c4d2;border-radius:22px;padding:25px 17px;margin:14px 0;width:100%;font-family:Georgia,serif;font-size:20px;line-height:2}
+.poem .urdu{font-size:23px;line-height:2.1}
+@media(max-width:390px){.screen{min-height:610px;padding:28px 15px}.keypad{grid-template-columns:repeat(3,75px);gap:10px}.key{height:68px}}
+</style></head>
 <body>
-<div class="stars"></div><div class="firework f1"></div><div class="firework f2"></div><div class="firework f3"></div>
-<button class="music" id="musicBtn" type="button">♫ Play soft music</button>
-<main><section class="card">
-<div class="kicker">A little surprise for you</div>
-<h1>Happy New<br>Year <span>2027</span> ✨</h1>
-<p class="subtitle">A new chapter, a fresh beginning, and a thousand beautiful possibilities.</p>
-<div class="envelope-wrap">
-<button class="envelope" id="envelope" aria-label="Open your New Year surprise">
-<span class="env-body"></span><span class="env-flap"></span><span class="seal">✦</span>
-</button>
-</div>
-<button id="openBtn" type="button">Open your surprise 💌</button>
-<div class="message" id="message">
-<div class="to">To someone special 🤍</div>
-<p class="note">May this year bring you peaceful days, genuine smiles, beautiful opportunities and countless reasons to be grateful. May every new beginning lead you towards something wonderful.</p>
-<div class="wishes">
-<div class="wish"><b>🌷 Kindness</b>A heart that makes the world softer.</div>
-<div class="wish"><b>✨ Strength</b>Courage for every new challenge.</div>
-<div class="wish"><b>🕊️ Peace</b>Calm days and a lighter heart.</div>
-<div class="wish"><b>🌟 Success</b>Dreams turning into achievements.</div>
-</div>
-<p class="note">Wishing you 12 months of happiness, 52 weeks of blessings and 365 days of hope. Happy New Year! 🥂</p>
-<button id="againBtn" type="button">Read it again ✨</button>
-</div>
-<div class="footer">Made with warm wishes • New Year 2027</div>
-</section></main>
+<div id="floaters"></div><button class="music" id="music">♫ Play Music</button>
+<main>
+<section class="screen active" id="s1">
+<div class="heart">💗</div><div class="small">A LITTLE SURPRISE FOR YOU</div>
+<h1>Welcome to<br>My New Year's<br>Surprise</h1>
+<p>Enter Secret New Year PIN</p><div class="dots" id="dots"><i class="dot"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i></div>
+<div class="keypad" id="keypad"></div><div class="hint">Psst... your surprise is waiting 🤫</div>
+</section>
+<section class="screen" id="s2"><div class="heart">💞</div><div class="small">A FRESH BEGINNING</div><h1>Happy New Year<br>2027!</h1><p>May this year bring you love, laughter, peace and beautiful memories.</p><div style="font-size:72px;margin:20px">🎆✨🎆</div><button class="btn" onclick="go(3)">Let's Begin 💗</button></section>
+<section class="screen" id="s3"><div class="small">A LITTLE GAME</div><h2>Pop the Balloons</h2><p>Tap each balloon to reveal a New Year wish 🎈</p><div class="balloon-area" id="balloons"></div><p id="balloonMsg">Pop all 4 balloons for your wishes!</p><button class="btn" id="nextBalloon" style="display:none" onclick="go(4)">Cake Time 🎂</button></section>
+<section class="screen" id="s4"><div class="small">MAKE A WISH</div><h2>Make a New Year Wish</h2><div class="cake" onclick="cakeReveal()">🎂</div><p id="cakeText">Tap the cake to make your wish come true ✨</p><button class="btn" id="cakeNext" style="display:none" onclick="go(5)">One Last Surprise 💌</button></section>
+<section class="screen" id="s5"><div class="small">A NOTE FOR YOU</div><h2>Four Beautiful Blessings</h2><div class="grid"><div class="quality"><b>Kindness 🌷</b>A heart that spreads goodness.</div><div class="quality"><b>Strength ✨</b>Courage for every new day.</div><div class="quality"><b>Peace 🕊️</b>Calm moments and contentment.</div><div class="quality"><b>Success 🌟</b>Dreams becoming achievements.</div></div><button class="btn" onclick="go(6)">Read Your Message 💌</button></section>
+<section class="screen" id="s6"><div class="small">WRITTEN WITH WARM WISHES</div><h2>This Wish Is For You</h2><div class="poem"><div class="urdu" dir="rtl">نیا سال خوشیوں کی سوغات لائے<br>ہر دن تمہارے لیے مسکراہٹ لائے<br>دعاؤں میں تمہارا نام رہے<br>تمہاری زندگی میں سکون اور کامیابی رہے 🤍</div><p>May Allah bless your days with happiness, protect your dreams and fill your year with endless reasons to smile. Happy New Year 2027! 💗</p></div><button class="btn" onclick="go(1);resetAll()">Restart ↻</button></section>
+</main>
 <script>
-const envelope=document.getElementById('envelope'), msg=document.getElementById('message'), openBtn=document.getElementById('openBtn');
-function reveal(){envelope.classList.add('open');msg.classList.add('show');openBtn.style.display='none';}
-envelope.addEventListener('click',reveal);openBtn.addEventListener('click',reveal);
-document.getElementById('againBtn').addEventListener('click',()=>{msg.classList.remove('show');envelope.classList.remove('open');openBtn.style.display='inline-block';});
-let audioCtx=null,oscillators=[],playing=false;
-document.getElementById('musicBtn').addEventListener('click',async()=>{
- const btn=document.getElementById('musicBtn');
- if(!playing){
-  audioCtx=new (window.AudioContext||window.webkitAudioContext)(); await audioCtx.resume();
-  const notes=[261.63,329.63,392,329.63,293.66,349.23,440,349.23]; let i=0;
-  const playNote=()=>{if(!playing)return;const o=audioCtx.createOscillator(),g=audioCtx.createGain();o.type='sine';o.frequency.value=notes[i++%notes.length];g.gain.setValueAtTime(.0001,audioCtx.currentTime);g.gain.exponentialRampToValueAtTime(.035,audioCtx.currentTime+.08);g.gain.exponentialRampToValueAtTime(.0001,audioCtx.currentTime+.55);o.connect(g);g.connect(audioCtx.destination);o.start();o.stop(audioCtx.currentTime+.6);setTimeout(playNote,620);};
-  playing=true;playNote();btn.textContent='Ⅱ Pause music';
- }else{playing=false;if(audioCtx){audioCtx.close();audioCtx=null;}btn.textContent='♫ Play soft music';}
-});
-</script>
-</body></html>
+const $=id=>document.getElementById(id);let pin='',musicOn=false,ctx=null,tones=[];
+function go(n){document.querySelectorAll('.screen').forEach(x=>x.classList.remove('active'));$('s'+n).classList.add('active')}
+function renderDots(){document.querySelectorAll('.dot').forEach((d,i)=>d.classList.toggle('on',i<pin.length))}
+function enter(k){if(k==='x'){pin=pin.slice(0,-1)}else if(pin.length<4){pin+=k}renderDots();if(pin.length===4){setTimeout(()=>{if(pin==='2027'){go(2)}else{pin='';renderDots();alert('Try again 💗 Hint: the New Year!')}},180)}}
+['1','2','3','4','5','6','7','8','9','x','0','✓'].forEach(k=>{let b=document.createElement('button');b.className='key';b.textContent=k==='x'?'⌫':k==='✓'?'✓':k;b.onclick=()=>enter(k==='✓'?'':k);$('keypad').appendChild(b)});
+const wishes=['May your days be full of kindness 🌷','May you find strength in every challenge ✨','May peace always live in your heart 🕊️','May your dreams turn into success 🌟'];let popped=0;
+wishes.forEach((w,i)=>{let b=document.createElement('button');b.className='balloon';b.textContent=['🎈','🎈','🎈','🎈'][i];b.onclick=()=>{if(b.classList.contains('gone'))return;b.classList.add('gone');popped++;$('balloonMsg').textContent=w;if(popped===4){$('balloonMsg').textContent='Four wishes just for you! 💗';$('nextBalloon').style.display='inline-block'}};$('balloons').appendChild(b)});
+function cakeReveal(){$('cakeText').textContent='May every wish in your heart find its way to you. Happy New Year! 🎉';$('cakeNext').style.display='inline-block'}
+function resetAll(){pin='';renderDots();popped=0;document.querySelectorAll('.balloon').forEach(b=>b.classList.remove('gone'));$('nextBalloon').style.display='none';$('cakeNext').style.display='none';$('cakeText').textContent='Tap the cake to make your wish come true ✨';$('balloonMsg').textContent='Pop all 4 balloons for your wishes!'}
+for(let i=0;i<24;i++){let e=document.createElement('span');e.className='float';e.textContent=Math.random()>.5?'♥':'♡';e.style.left=Math.random()*100+'%';e.style.animationDuration=(8+Math.random()*10)+'s';e.style.animationDelay=(-Math.random()*15)+'s';e.style.fontSize=(12+Math.random()*20)+'px';$('floaters').appendChild(e)}
+$('music').onclick=async()=>{if(!musicOn){ctx=new(window.AudioContext||window.webkitAudioContext)();await ctx.resume();musicOn=true;$('music').textContent='Ⅱ Pause Music';let seq=[523.25,659.25,783.99,659.25,587.33,698.46,880,698.46],i=0;function note(){if(!musicOn)return;let o=ctx.createOscillator(),g=ctx.createGain();o.type='sine';o.frequency.value=seq[i++%seq.length];g.gain.setValueAtTime(.0001,ctx.currentTime);g.gain.exponentialRampToValueAtTime(.025,ctx.currentTime+.08);g.gain.exponentialRampToValueAtTime(.0001,ctx.currentTime+.5);o.connect(g);g.connect(ctx.destination);o.start();o.stop(ctx.currentTime+.55);setTimeout(note,620)}note()}else{musicOn=false;if(ctx)ctx.close();ctx=null;$('music').textContent='♫ Play Music'}};
+</script></body></html>
