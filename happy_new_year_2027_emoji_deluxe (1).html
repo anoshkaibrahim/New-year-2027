@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f9d8e8"><title>365 Days of Magic | Happy New Year 2027</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:wght@500;600;700&display=swap');
+*{box-sizing:border-box}body{margin:0;color:#643c55;font-family:'DM Sans',sans-serif;background:linear-gradient(135deg,#fff2f8,#f5d5e7 45%,#e9def8);overflow-x:hidden}
+body:before,body:after{content:"";position:fixed;width:340px;height:340px;border-radius:50%;filter:blur(75px);opacity:.42;z-index:-1}body:before{background:#f6a5c7;top:-120px;left:-130px}body:after{background:#c8a5e8;right:-130px;bottom:-130px}
+main{width:min(960px,93%);margin:18px auto 50px;text-align:center}.panel{position:relative;overflow:hidden;background:#ffffffb8;border:1px solid #fff;border-radius:30px;padding:clamp(23px,5vw,52px);box-shadow:0 20px 65px #98547720;backdrop-filter:blur(15px);animation:in .65s ease both}.panel:before{content:"";position:absolute;inset:9px;border:1px solid #eabed3;border-radius:23px;pointer-events:none}.panel>*{position:relative}.hidden{display:none}
+h1,h2,h3{font-family:'Playfair Display',serif;color:#a34875}h1{font-size:clamp(48px,10vw,90px);line-height:1.02;margin:17px 0;text-shadow:0 4px 20px #d995b340}h2{font-size:clamp(30px,6vw,45px);margin:10px 0 18px}h3{font-size:24px;margin:9px 0;color:#a34875}
+p{font-size:clamp(15px,2.5vw,18px);line-height:1.8;margin:12px auto;max-width:730px}.top{font-size:11px;letter-spacing:4px;text-transform:uppercase;color:#a85a7e;font-weight:700}.orn{font-size:27px;letter-spacing:9px;margin:8px;color:#bd6b96}.line{width:100px;height:2px;background:linear-gradient(90deg,transparent,#d78cad,transparent);margin:20px auto}
+button{border:1px solid white;border-radius:999px;padding:13px 22px;margin:8px;background:linear-gradient(120deg,#d77ba5,#aa75c9);color:white;font-weight:700;cursor:pointer;box-shadow:0 8px 22px #a9578735;transition:.2s}button:hover{transform:translateY(-3px)}.soft{background:#fff0f7;color:#a34875;border:1px solid #f0c5d9;box-shadow:none}
+#pin{font-size:22px;letter-spacing:10px;text-align:center;width:165px;padding:12px;border:1px solid #dba8c3;border-radius:15px;background:#fff9fc;color:#803d62}.hint,small{font-size:12px;color:#9b7188}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:13px;margin:24px 0}.card{padding:20px 15px;border-radius:22px;background:linear-gradient(145deg,#fff,#fff0f7);border:1px solid white;box-shadow:0 9px 25px #a95e8012}.emoji{font-size:31px}.card p{font-size:14px;line-height:1.65;margin:5px 0}
+.quote{font-family:'Playfair Display',serif;font-style:italic;font-size:20px;line-height:1.9;background:linear-gradient(135deg,#fff5fa,#f7effc);border:1px solid white;border-radius:22px;padding:22px;margin:20px auto;max-width:740px}
+.balloon{display:inline-flex;align-items:center;justify-content:center;width:68px;height:84px;border-radius:50%;margin:10px;color:white;font-size:24px;cursor:pointer;box-shadow:inset -8px -7px 15px #0001;animation:float 3s ease-in-out infinite}.balloon:nth-child(2){animation-delay:.5s}.balloon:nth-child(3){animation-delay:1s}.balloon:nth-child(4){animation-delay:1.5s}
+@keyframes float{50%{transform:translateY(-12px) rotate(4deg)}}@keyframes in{from{opacity:0;transform:translateY(13px)}to{opacity:1;transform:none}}
+.cake{font-size:90px;cursor:pointer;display:inline-block}.cake:hover{transform:scale(1.08)}.wishbox{background:#fff7fb;border:1px dashed #dfa9c4;border-radius:18px;padding:17px;margin:15px auto;max-width:700px}.counter{font-size:13px;color:#a65c80;letter-spacing:2px}
+footer{font-size:12px;letter-spacing:1px;color:#9b7188;margin:22px 0}.floaty{position:fixed;bottom:-30px;pointer-events:none;animation:rise 8s linear forwards;z-index:0}@keyframes rise{to{transform:translateY(-110vh) rotate(35deg);opacity:0}}
+@media(max-width:480px){main{margin-top:10px}.panel{border-radius:24px}.panel:before{inset:7px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.card{padding:15px 9px}.card p{font-size:12px}.balloon{width:57px;height:74px;margin:7px}}
+</style></head>
+<body><main>
+<section class="panel" id="gate"><div class="orn">✧ ♡ ✧</div><div class="top">A whole universe of wishes, just for you</div><h1>Happy New<br>Year 2027</h1><div class="line"></div><p>🌸 365 new days • ✨ 365 new chances • 💖 A million reasons to smile! This little surprise is made to send happiness your way. 🥰🎀</p><p><b>Enter the secret code to open your gift</b></p><input id="pin" maxlength="4" inputmode="numeric" placeholder="••••"><br><button onclick="unlock()">Open Your Magical Gift ✨</button><div class="hint">Hint: the year we're welcoming ♡</div></section>
+
+<section class="panel hidden" id="welcome"><div class="orn">🌷 ✨ 🦋 ✨ 🌷</div><div class="top">A new chapter, a fresh beginning</div><h1>Welcome,<br>Beautiful 2027!</h1><div class="line"></div><p>May your days sparkle with happiness, your heart stay full of hope, and your life be sprinkled with moments worth remembering. You deserve a year as lovely as the kind wishes you send into the world. 💞</p><button onclick="show('wishes')">Let the wishes begin 💌</button></section>
+
+<section class="panel hidden" id="wishes"><div class="orn">♡ ✧ ♡</div><div class="top">A little wish for every part of life</div><h2>May this year bring you…</h2><div class="grid">
+<div class="card"><div class="emoji">🌸</div><h3>Happiness</h3><p>😊 Little joys, 😍 big smiles, and 🌸 countless beautiful moments. ✨</p></div>
+<div class="card"><div class="emoji">🕊️</div><h3>Peace</h3><p>🕊️ A calm heart, 🌙 peaceful days, and 🤍 comfort in every season. 🌿</p></div>
+<div class="card"><div class="emoji">🌟</div><h3>Success</h3><p>💪 May your hard work open doors to 🌟 wonderful opportunities. 🚪💖</p></div>
+<div class="card"><div class="emoji">🦋</div><h3>Growth</h3><p>📚 New lessons, 🦋 new strength, and 💎 confidence in your journey. 🌈</p></div>
+<div class="card"><div class="emoji">💐</div><h3>Love</h3><p>🥰 Kind people, 🤝 sincere connections, and 🏡 warmth all around. 💐</p></div>
+<div class="card"><div class="emoji">🍀</div><h3>Good Fortune</h3><p>🍀 Unexpected blessings and 🎁 lovely surprises along the way. ✨</p></div>
+<div class="card"><div class="emoji">🌙</div><h3>Hope</h3><p>🌅 May tomorrow always feel full of possibility, hope and light. ☀️</p></div>
+<div class="card"><div class="emoji">💎</div><h3>Confidence</h3><p>👑 May you recognise your worth and 🎉 celebrate every step. 💗</p></div>
+</div><button onclick="show('duas')">A page full of duas 🤲</button></section>
+
+<section class="panel hidden" id="duas"><div class="orn">🤍 🌙 🤍</div><div class="top">A bundle of heartfelt prayers</div><h2>My duas for you</h2>
+<div class="quote">May Allah bless your days with barakah, your heart with sukoon, and your path with khair. Ameen. 🤲</div>
+<div class="grid">
+<div class="card"><div class="emoji">🤲</div><p>🤲 May Allah accept your sincere duas and grant what is best for you. Ameen. 🤍</p></div>
+<div class="card"><div class="emoji">🌷</div><p>🌷 May every difficulty become easier and every worry find relief. 🕊️</p></div>
+<div class="card"><div class="emoji">✨</div><p>✨ May Allah fill your life with halal rizq, barakah and contentment. 🤲</p></div>
+<div class="card"><div class="emoji">🕊️</div><p>🏡 May your home always be filled with peace, mercy and happiness. 💞</p></div>
+<div class="card"><div class="emoji">🌙</div><p>🛡️ May Allah protect you and those dear to you wherever you go. 🤍</p></div>
+<div class="card"><div class="emoji">💗</div><p>🌸 May you always find countless reasons to say Alhamdulillah. 🤲</p></div>
+<div class="card"><div class="emoji">🌼</div><p>💗 May your good intentions lead you towards beautiful outcomes. 🌈</p></div>
+<div class="card"><div class="emoji">⭐</div><p>🌙 May Allah guide every step towards what is good for you. 🤲</p></div>
+</div><p><b>Ameen Sum Ameen 🤍</b></p><button onclick="show('balloons')">Pop some happiness 🎈</button></section>
+
+<section class="panel hidden" id="balloons"><div class="orn">🎀 ✨ 🎀</div><div class="top">A little happiness is waiting inside</div><h2>Pop the balloons!</h2><p>Tap every balloon and collect its little surprise.</p><div id="balloonsArea">
+<div class="balloon" style="background:linear-gradient(145deg,#f5a1c2,#d76e9c)" onclick="pop(this,'A reason to smile')">♡</div>
+<div class="balloon" style="background:linear-gradient(145deg,#d6a8eb,#9c70c6)" onclick="pop(this,'A beautiful memory')">✦</div>
+<div class="balloon" style="background:linear-gradient(145deg,#f2b7ca,#d989aa)" onclick="pop(this,'A lovely surprise')">♡</div>
+<div class="balloon" style="background:linear-gradient(145deg,#a9c4e9,#7596ca)" onclick="pop(this,'A dream coming true')">✧</div>
+<div class="balloon" style="background:linear-gradient(145deg,#f7c88f,#d99469)" onclick="pop(this,'A day full of laughter')">☆</div>
+</div><p id="balloonMsg" aria-live="polite"></p><button onclick="show('compliments')">One more lovely page 💝</button></section>
+
+<section class="panel hidden" id="compliments"><div class="orn">💌 🌸 💌</div><div class="top">A reminder you can keep</div><h2>Little reminders for you</h2><div class="grid">
+<div class="card"><div class="emoji">💗</div><p>☀️ You make this world a little brighter just by being in it. 💛</p></div>
+<div class="card"><div class="emoji">🌻</div><p>👣 Your small steps still count. Be proud of how far you have come. 🌷</p></div>
+<div class="card"><div class="emoji">🦋</div><p>🦋 You are allowed to grow at your own pace. 🌱</p></div>
+<div class="card"><div class="emoji">🌈</div><p>🌧️ After every cloudy day, there is still room for sunshine. 🌈☀️</p></div>
+<div class="card"><div class="emoji">🧸</div><p>💐 May you receive the same kindness you give to others. 💗</p></div>
+<div class="card"><div class="emoji">🎀</div><p>🎀 Never forget to celebrate the lovely little things. 🥳</p></div>
+</div><div class="quote">“May your 2027 be softer, brighter, kinder, and full of moments that make your heart say: Alhamdulillah.”</div><button onclick="show('cake')">Let's celebrate! 🎂</button></section>
+
+<section class="panel hidden" id="cake"><div class="orn">✨ 🎀 ✨</div><div class="top">A sweet little celebration</div><h2>Make a wish…</h2><div class="cake" onclick="this.textContent='🍰';document.getElementById('cakeMsg').textContent='May your sweetest wishes find their way to you. Ameen! 💗'">🎂</div><p id="cakeMsg">Tap the cake to reveal a final blessing.</p><button onclick="show('final')">Your final message 🤍</button></section>
+
+<section class="panel hidden" id="final"><div class="orn">💗 ✨ 🌙 ✨ 💗</div><div class="top">A little note, from the heart</div><h1>Dear You,</h1><div class="line"></div><div class="quote">May the coming days be gentle with you,<br>may your quiet prayers find beautiful answers,<br>may your efforts turn into achievements,<br>may your heart never run out of hope,<br>and may happiness visit you in unexpected ways.<br><br>Keep growing, keep glowing, and keep choosing kindness. A beautiful chapter is waiting for you. 🌷</div><h2>Happy New Year 2027! 🤍</h2><p>May Allah make this year full of khair, barakah, health, peace and countless reasons to smile. Ameen. 🤲</p><button onclick="location.reload()">Enjoy the surprise again ↻</button></section>
+<footer>♡ Made with love, duas &amp; a thousand wishes ♡</footer></main>
+<script>
+function unlock(){if(document.getElementById('pin').value==='2027')show('welcome');else alert('Try again! The hint is 2027 💗')}
+function show(id){document.querySelectorAll('main section').forEach(x=>x.classList.add('hidden'));document.getElementById(id).classList.remove('hidden');scrollTo({top:0,behavior:'smooth'})}
+function pop(el,msg){el.style.visibility='hidden';document.getElementById('balloonMsg').textContent='✨ '+msg+'! ✨'}
+document.getElementById('pin').addEventListener('keydown',e=>{if(e.key==='Enter')unlock()});
+setInterval(()=>{let x=document.createElement('span');x.className='floaty';x.textContent=['♡','♥','✧','✨','🌸','🦋'][Math.floor(Math.random()*6)];x.style.left=Math.random()*100+'vw';x.style.fontSize=(14+Math.random()*20)+'px';x.style.color=['#e66da4','#b77cdb','#d58ba9'][Math.floor(Math.random()*3)];document.body.appendChild(x);setTimeout(()=>x.remove(),8000)},650);
+</script></body></html>
